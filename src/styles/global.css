@@ -12,7 +12,9 @@ button {
   cursor: pointer;
   font-family: inherit;
 }
-button:hover {
+button:hover,
+a.cta:hover,
+a.boton:hover {
   filter: brightness(1.12);
 }
 a:focus-visible,

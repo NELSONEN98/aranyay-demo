@@ -35,8 +35,7 @@ Los estilos de cada elemento están en línea, tal como salieron del diseño.
 
 ## Pendiente antes de publicar
 
-- **Botones sin acción:** «Reservar en Airbnb» (Hero, Header, Footer), «Escribir por WhatsApp» (Hero, Footer) y «Pedir café» (Cafe). Para activarlos, cambia cada `<button type="button">` por un enlace:
-  - Airbnb: `<a href="URL_DEL_ANUNCIO" target="_blank" rel="noreferrer">`
+- **Botones sin acción:** «Escribir por WhatsApp» (Hero, Footer) y «Pedir café» (Cafe). Para activarlos, cambia cada `<button type="button">` por un enlace (los de Airbnb ya están hechos, con la URL en `src/data/links.js`):
   - WhatsApp: `<a href="https://wa.me/57XXXXXXXXXX?text=Hola" target="_blank" rel="noreferrer">`
   - Conserva el mismo `style` y añade `textDecoration: 'none'`.
 - **Blog:** `/escribir` no guarda nada ni pide contraseña. Conéctala a un CMS o API con acceso privado, o quita la ruta de `App.jsx` y el botón de `Cuaderno.jsx`.

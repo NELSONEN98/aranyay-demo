@@ -1,6 +1,7 @@
 import Header from './Header';
 import hero from '../assets/img/hero.jpg';
 import logoAirbnb from '../assets/img/airbnb.png';
+import { AIRBNB_URL } from '../data/links';
 
 export default function Hero() {
   return (
@@ -111,8 +112,10 @@ export default function Hero() {
                 paddingTop: '24px',
               }}
             >
-              <button
-                type="button"
+              <a
+                href={AIRBNB_URL}
+                target="_blank"
+                rel="noreferrer"
                 className="cta"
                 style={{
                   minHeight: '46px',
@@ -127,6 +130,7 @@ export default function Hero() {
                   alignItems: 'center',
                   justifyContent: 'center',
                   gap: '8px',
+                  textDecoration: 'none',
                 }}
               >
                 Reservar en
@@ -135,7 +139,7 @@ export default function Hero() {
                   alt="Airbnb"
                   style={{ display: 'block', width: '73px', height: '23px' }}
                 />
-              </button>
+              </a>
               <button
                 type="button"
                 className="cta"

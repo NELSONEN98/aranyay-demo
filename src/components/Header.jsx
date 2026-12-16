@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import logo from '../assets/img/logo.png';
 import logoAirbnb from '../assets/img/airbnb.png';
+import { AIRBNB_URL } from '../data/links';
 
 // Logo, nombre y menú. En pantallas de hasta 1200 px se muestra el menú hamburguesa.
 export default function Header() {
@@ -278,8 +279,11 @@ export default function Header() {
             >
               Anfitrionas
             </a>
-            <button
-              type="button"
+            <a
+              href={AIRBNB_URL}
+              target="_blank"
+              rel="noreferrer"
+              className="boton"
               style={{
                 marginTop: '24px',
                 minHeight: '56px',
@@ -293,6 +297,7 @@ export default function Header() {
                 alignItems: 'center',
                 justifyContent: 'center',
                 gap: '10px',
+                textDecoration: 'none',
               }}
             >
               Reservar en
@@ -301,7 +306,7 @@ export default function Header() {
                 alt="Airbnb"
                 style={{ display: 'block', width: '89px', height: '28px' }}
               />
-            </button>
+            </a>
           </nav>
         </>
       )}

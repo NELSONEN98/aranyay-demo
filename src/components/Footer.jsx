@@ -1,4 +1,5 @@
 import logoAirbnb from '../assets/img/airbnb.png';
+import { AIRBNB_URL } from '../data/links';
 import logo from '../assets/img/logo.png';
 
 export default function Footer() {
@@ -70,8 +71,10 @@ export default function Footer() {
               Reserven por Airbnb o escríbannos si quieren preguntar algo antes de venir.
             </p>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px' }}>
-              <button
-                type="button"
+              <a
+                href={AIRBNB_URL}
+                target="_blank"
+                rel="noreferrer"
                 className="cta"
                 style={{
                   minHeight: '46px',
@@ -86,6 +89,7 @@ export default function Footer() {
                   alignItems: 'center',
                   justifyContent: 'center',
                   gap: '8px',
+                  textDecoration: 'none',
                 }}
               >
                 Reservar en
@@ -94,7 +98,7 @@ export default function Footer() {
                   alt="Airbnb"
                   style={{ display: 'block', width: '73px', height: '23px' }}
                 />
-              </button>
+              </a>
               <button
                 type="button"
                 className="cta"
