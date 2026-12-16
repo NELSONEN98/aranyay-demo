@@ -1,0 +1,55 @@
+// Para poner una obra real: guarda la foto en src/assets/img, impórtala aquí y asígnala a `imagen`.
+//   import obra1 from '../assets/img/obra-1.jpg';
+// `proporcion` es ancho dividido entre alto.
+export const pinturas = [
+  {
+    id: 1,
+    imagen: null,
+    titulo: '[Título de la obra]',
+    detalle: '[Autora], [técnica], [medidas]',
+    proporcion: 3 / 2,
+    color: '#6FA39A',
+    colorClaro: '#C5DAD4',
+    texto: '#0B211D',
+  },
+  {
+    id: 2,
+    imagen: null,
+    titulo: '[Título de la obra]',
+    detalle: '[Autora], [técnica], [medidas]',
+    proporcion: 4 / 5,
+    color: '#EBC469',
+    colorClaro: '#F3E3B8',
+    texto: '#3B2A10',
+  },
+  {
+    id: 3,
+    imagen: null,
+    titulo: '[Título de la obra]',
+    detalle: '[Autora], [técnica], [medidas]',
+    proporcion: 4 / 5,
+    color: '#D98A7E',
+    colorClaro: '#EFCFC9',
+    texto: '#32100C',
+  },
+  {
+    id: 4,
+    imagen: null,
+    titulo: '[Título de la obra]',
+    detalle: '[Autora], [técnica], [medidas]',
+    proporcion: 3 / 2,
+    color: '#8CC6C6',
+    colorClaro: '#CBE4E4',
+    texto: '#0B211D',
+  },
+  {
+    id: 5,
+    imagen: null,
+    titulo: '[Título de la obra]',
+    detalle: '[Autora], [técnica], [medidas]',
+    proporcion: 3 / 2,
+    color: '#A9BE72',
+    colorClaro: '#DAE3C0',
+    texto: '#1C260A',
+  },
+];
