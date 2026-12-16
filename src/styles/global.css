@@ -12,6 +12,11 @@ button {
   cursor: pointer;
   font-family: inherit;
 }
+/* Los CTA pueden ser <a> o <button>: mismo modelo de caja para que midan igual */
+.cta,
+.boton {
+  box-sizing: border-box;
+}
 button:hover,
 a.cta:hover,
 a.boton:hover {
