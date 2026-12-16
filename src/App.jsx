@@ -13,7 +13,7 @@ const TITULOS = {
 export default function App() {
   const { pathname } = useLocation();
   useEffect(() => {
-    window.scrollTo(0, 0);
+    window.scrollTo({ top: 0, behavior: 'instant' });
     document.title = TITULOS[pathname] ?? TITULOS['/'];
   }, [pathname]);
   return (
