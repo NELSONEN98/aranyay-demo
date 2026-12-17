@@ -114,7 +114,7 @@ export default function PinturasPage() {
               gap: 'clamp(48px, 5vw, 72px)',
             }}
           >
-            {columna([1, 3])}
+            {columna([2, 4])}
           </div>
           <div
             style={{
@@ -125,7 +125,7 @@ export default function PinturasPage() {
               gap: 'clamp(48px, 5vw, 72px)',
             }}
           >
-            {columna([2, 4, 5])}
+            {columna([1, 3, 5])}
           </div>
         </div>
       </main>

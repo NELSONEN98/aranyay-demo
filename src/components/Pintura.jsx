@@ -2,7 +2,7 @@ const serif = "'Averia Serif Libre', serif";
 
 // Una obra con su ficha. Si la pintura no tiene `imagen`, se ve un recuadro de color.
 export default function Pintura({ pintura, carrusel = false }) {
-  const { id, imagen, titulo, detalle, proporcion, color, colorClaro, texto } = pintura;
+  const { id, imagen, alt, titulo, detalle, proporcion, color, colorClaro, texto } = pintura;
   // En el carrusel todas tienen la misma altura; el ancho sale de la proporción.
   const ancho = `clamp(${228 * proporcion}px, ${34 * proporcion}vw, ${440 * proporcion}px)`;
   return (
@@ -16,7 +16,8 @@ export default function Pintura({ pintura, carrusel = false }) {
       {imagen ? (
         <img
           src={imagen}
-          alt={titulo}
+          alt={alt ?? titulo}
+          loading="lazy"
           style={{
             display: 'block',
             width: '100%',
