@@ -1,4 +1,5 @@
 import Header from './Header';
+import Disponibilidad from './Disponibilidad';
 import hero from '../assets/img/hero.jpg';
 import logoAirbnb from '../assets/img/airbnb.png';
 import { AIRBNB_URL } from '../data/links';
@@ -103,6 +104,7 @@ export default function Hero() {
               <br />
               Superanfitrionas, con 7 años recibiendo huéspedes.
             </p>
+            <Disponibilidad />
             <div
               style={{
                 display: 'flex',
